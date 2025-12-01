@@ -1,0 +1,6 @@
+﻿services:
+  centralapi:
+    image: centralapi
+    build:
+      context: .
+      dockerfile: CentralAPI/Dockerfile
